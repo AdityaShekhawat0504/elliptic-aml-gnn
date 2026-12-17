@@ -1,6 +1,7 @@
 # Explainable AML Detection on the Elliptic Bitcoin Graph
 
 [![CI](https://github.com/AdityaShekhawat0504/elliptic-aml-gnn/actions/workflows/ci.yml/badge.svg)](https://github.com/AdityaShekhawat0504/elliptic-aml-gnn/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **A GraphSAGE GNN and an XGBoost baseline compared on 203k Bitcoin transactions. GNNExplainer then shows *which* laundering patterns only the graph can catch.**
 
@@ -229,3 +230,7 @@ Versions are pinned in `requirements.txt`.
   explanations are.
 - **Single dataset, offline batch only.** There is no serving path, streaming
   or calibration of alert thresholds.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
